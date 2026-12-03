@@ -74,7 +74,7 @@ const socialLinks: LinksType[] = [
 
 const projectsData: ProjectType[] = [
   {
-    imgSrc: '/images/asphalteye.png',
+    imgSrc: '/images/asphalteyecover.png',
     title: 'AsphaltEye – Road Damage Detection',
     tags: ['AI & Full-Stack'],
     projectLink: 'https://github.com/Fachrilfr/Road-Damage-Detection',
@@ -86,7 +86,7 @@ const projectsData: ProjectType[] = [
     outcome: 'The project successfully delivered a functional web application capable of real-time road damage detection and defect counting, complemented by a production-ready community reporting system that allows citizens to submit verified reports with photos and precise GPS coordinates. Through this experience, I gained invaluable lessons in bridging deep learning models with production-ready web applications. I learned the importance of optimizing AI model weights for computational efficiency and mastered how to architect a full-stack system that handles heavy media processing asynchronously.'
   },
   {
-    imgSrc: '/images/tanara.png',
+    imgSrc: '/images/tanaracover.png',
     title: 'Tanara – SIBI Sign Language Detector',
     tags: ['AI & Full-Stack'],
     projectLink: 'https://github.com/Fachrilfr/SIBI-Sign-Language-Detector',
@@ -98,7 +98,7 @@ const projectsData: ProjectType[] = [
     outcome: 'The project delivered a fully functional web application for SIBI translation and learning that recognizes gestures from live webcams or media uploads, complete with a text-to-sign visualizer and a gamified 60-second quiz engine. Through this experience, I gained invaluable lessons in optimizing lightweight deep learning architectures (MobileNetV2) for resource-constrained environments. I also mastered how to seamlessly synchronize frontend state management with real-time video streaming data from the backend to create a highly responsive and engaging user experience.'
   },
   {
-    imgSrc: '/images/hema.png',
+    imgSrc: '/images/hemacover.png',
     title: 'HemaVision – Automated Blood Cell Analyzer',
     tags: ['AI & Full-Stack'],
     projectLink: 'https://github.com/Fachrilfr/Blood-Analyzer',

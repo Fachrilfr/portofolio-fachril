@@ -18,13 +18,19 @@ import { Sidebar } from '@/components/Sidebar';
 import { FloatingMenu } from '@/components/FloatingMenu';
 import { Profile } from '@/components/Profile';
 
-createRoot(document.getElementById("root")!).render(
-  <StrictMode>
-    <div className="min-h-screen lg:flex lg:justify-center lg:items-start lg:gap-10">
-      <Sidebar/>
-      <FloatingMenu />
-      <Profile />
-      <App />
-    </div>
-  </StrictMode>,
-)
+const root = document.getElementById('root')!;
+root.dataset.portfolioReady = '';
+const introAnimations = root.getAnimations({ subtree: true });
+
+Promise.allSettled(introAnimations.map(animation => animation.finished)).then(() => {
+  createRoot(root).render(
+    <StrictMode>
+      <div className="min-h-screen lg:flex lg:justify-center lg:items-start lg:gap-10">
+        <Sidebar />
+        <FloatingMenu />
+        <Profile />
+        <App />
+      </div>
+    </StrictMode>,
+  );
+});

@@ -24,15 +24,73 @@
   <meta property="twitter:description" content="Portfolio of Muhammad Fachril Firmansyah, exploring Fullstack Development, Machine Learning, and Computer Vision." />
   <meta property="twitter:image" content="/avatar.jpg" />
 
-  <!-- google font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap" rel="stylesheet">
+  <style>
+    /* From Uiverse.io by SelfMadeSystem - https://uiverse.io/SelfMadeSystem/pretty-treefrog-77
+       MIT License, Copyright (c) SelfMadeSystem (SelfMadeSystem) */
+    #preloader {
+      position: fixed;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      background: #171717;
+    }
+
+    .preloader-letters {
+      width: min(44vw, 12rem);
+      height: auto;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      #preloader path {
+        animation: preloader-dash 2s ease-in-out infinite,
+                   preloader-offset 2s linear infinite;
+      }
+
+      [data-portfolio-ready] #preloader path {
+        animation-iteration-count: 1;
+      }
+    }
+
+    @keyframes preloader-dash {
+      0% { stroke-dasharray: 0 1 359 0; }
+      50% { stroke-dasharray: 0 359 1 0; }
+      100% { stroke-dasharray: 359 1 0 0; }
+    }
+
+    @keyframes preloader-offset {
+      from { stroke-dashoffset: 365; }
+      to { stroke-dashoffset: 5; }
+    }
+  </style>
 
 </head>
 
 <body>
-  <div id="root"></div>
+  <div id="root">
+    <div id="preloader" role="status" aria-label="Loading Fachril's portfolio">
+      <svg class="preloader-letters" viewBox="0 0 270 64" width="270" height="64" aria-hidden="true">
+        <title>FCHRL</title>
+        <defs>
+          <linearGradient id="preloader-gradient" gradientUnits="userSpaceOnUse" x1="4" x2="266" y1="32" y2="32">
+            <stop stop-color="#f5c542" />
+            <stop offset="0.5" stop-color="#e8445a" />
+            <stop offset="1" stop-color="#a855f7" />
+          </linearGradient>
+        </defs>
+        <g fill="none" stroke="url(#preloader-gradient)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+          <path pathLength="360" d="M8 55V9H42 M8 31H35" />
+          <path pathLength="360" d="M96 15C91 10 86 8 79 8C65 8 56 18 56 32S65 56 79 56C86 56 92 53 97 48" />
+          <path pathLength="360" d="M115 9V55 M115 32H149 M149 9V55" />
+          <path pathLength="360" d="M170 55V9H188C209 9 209 33 188 33H170 M187 33L206 55" />
+          <path pathLength="360" d="M226 9V55H262" />
+        </g>
+      </svg>
+    </div>
+    <noscript>
+      <style>#preloader { display: none; }</style>
+      Please enable JavaScript to view Fachril's portfolio.
+    </noscript>
+  </div>
   <script type="module" src="/src/main.tsx"></script>
 </body>
 

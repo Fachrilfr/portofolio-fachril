@@ -10,8 +10,10 @@ import { fadeUp, staggerContainer } from '@/lib/animations';
 import { Button } from '@/components/ui/button';
 import { SparkleIcon } from 'lucide-react';
 
+const ARABIC_GREETING = 'مرحبًا بالعالم!';
 const GREETINGS = [
   'Halo, dunia!',       // Indonesian
+  ARABIC_GREETING,
   'Hello, world!',       // English
   '¡Hola, mundo!',       // Spanish
   'Bonjour, le monde!',  // French
@@ -24,6 +26,7 @@ const GREETINGS = [
 ];
 
 const TypewriterText = ({ text }: { text: string }) => {
+  const segments = text === ARABIC_GREETING ? text.split(/(\s+)/) : text.split('');
   return (
     <>
       <motion.span
@@ -35,7 +38,7 @@ const TypewriterText = ({ text }: { text: string }) => {
           exit: { transition: { staggerChildren: 0.05, staggerDirection: -1 } }
         }}
       >
-        {text.split('').map((char, index) => (
+        {segments.map((char, index) => (
           <motion.span
             key={`${index}-${char}`}
             variants={{
@@ -51,7 +54,7 @@ const TypewriterText = ({ text }: { text: string }) => {
       <motion.span
         animate={{ opacity: [1, 0, 1] }}
         transition={{ duration: 0.8, repeat: Infinity, ease: 'linear' }}
-        className="inline-block w-[4px] h-[0.9em] bg-current ml-2 align-middle rounded-full"
+        className="inline-block w-[4px] h-[0.9em] bg-current ms-2 align-middle rounded-full"
       />
     </>
   );
@@ -88,6 +91,8 @@ export const Hero = () => {
         <AnimatePresence mode='wait'>
           <motion.h1
             key={index}
+            dir={GREETINGS[index] === ARABIC_GREETING ? 'rtl' : 'ltr'}
+            lang={GREETINGS[index] === ARABIC_GREETING ? 'ar' : undefined}
             className='text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-[#f5c542] via-[#e8445a] to-[#a855f7] bg-clip-text text-transparent'
           >
             <TypewriterText text={GREETINGS[index]} />
