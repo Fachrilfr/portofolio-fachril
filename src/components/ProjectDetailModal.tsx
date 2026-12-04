@@ -3,6 +3,7 @@
  * @license Apache-2.0
  */
 
+import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { X, ExternalLink, Github } from "lucide-react";
 import type { ProjectType } from "@/types";
@@ -17,7 +18,16 @@ export const ProjectDetailModal = ({
   project,
   onClose,
 }: ProjectDetailModalProps) => {
+  const [selectedImage, setSelectedImage] = useState(0);
   if (!project) return null;
+  const images = [
+    { src: project.imgSrc, title: project.title },
+    ...(project.screenshots ?? []).map((item, index) => ({
+      src: item.src,
+      title: item.title ?? `${project.title}, screenshot ${index + 1}`,
+    })),
+  ];
+  const preview = images[selectedImage];
 
   // Detect project platform link
   const isFigma = project.projectLink.includes("figma.com");
@@ -57,15 +67,30 @@ export const ProjectDetailModal = ({
             {/* IMAGE HEADER */}
             <div className="relative aspect-[16/8] w-full overflow-hidden bg-neutral-950">
               <img
-                src={project.imgSrc}
-                alt={project.title}
-                className="w-full h-full object-cover"
+                src={preview.src}
+                alt={preview.title}
+                className={images.length > 1 ? "w-full h-full object-contain" : "w-full h-full object-cover"}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-white dark:from-neutral-900 via-white/20 dark:via-neutral-900/20 to-transparent" />
+              {images.length === 1 && <div className="absolute inset-0 bg-gradient-to-t from-white dark:from-neutral-900 via-white/20 dark:via-neutral-900/20 to-transparent" />}
             </div>
-
             {/* CONTENT */}
-            <div className="p-6 md:p-8 -mt-10 relative z-10">
+            <div className={`p-6 md:p-8 relative z-10 ${images.length === 1 ? "-mt-10" : ""}`}>
+              {images.length > 1 && (
+                <div className="flex gap-2 overflow-x-auto snap-x snap-proximity mb-6 p-1">
+                  {images.map((item, index) => (
+                    <button
+                      key={item.src}
+                      type="button"
+                      onClick={() => setSelectedImage(index)}
+                      aria-label={item.title}
+                      aria-pressed={selectedImage === index}
+                      className="w-24 shrink-0 snap-start cursor-pointer rounded-md border hover:border-primary aria-pressed:ring-2 aria-pressed:ring-primary"
+                    >
+                      <img src={item.src} alt="" className="w-full aspect-video object-contain rounded-md" />
+                    </button>
+                  ))}
+                </div>
+              )}
               {/* TAGS */}
               <div className="flex flex-wrap gap-2 mb-4">
                 {project.tags.map((tag, i) => (

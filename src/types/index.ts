@@ -7,6 +7,7 @@ import type { JSX } from 'react';
 
 export type ProjectType = {
   imgSrc: string;
+  screenshots?: { src: string; title?: string }[];
   title: string;
   tags: string[];
   projectLink: string;

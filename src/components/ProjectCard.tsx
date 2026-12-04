@@ -26,11 +26,11 @@ export const ProjectCard = ({
     >
       <div className='relative'>
         {/* IMAGE */}
-        <figure className='overflow-hidden rounded-lg aspect-[16/10]'>
+        <figure className='overflow-hidden rounded-lg aspect-[1915/1081]'>
           <img
             src={imgSrc}
             alt={title}
-            className='w-full h-full object-cover rounded-lg transition duration-500 group-hover:scale-105'
+            className='w-full h-full object-contain'
           />
         </figure>
 

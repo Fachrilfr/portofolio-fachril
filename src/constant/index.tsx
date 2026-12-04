@@ -98,7 +98,7 @@ const projectsData: ProjectType[] = [
     outcome: 'The project delivered a fully functional web application for SIBI translation and learning that recognizes gestures from live webcams or media uploads, complete with a text-to-sign visualizer and a gamified 60-second quiz engine. Through this experience, I gained invaluable lessons in optimizing lightweight deep learning architectures (MobileNetV2) for resource-constrained environments. I also mastered how to seamlessly synchronize frontend state management with real-time video streaming data from the backend to create a highly responsive and engaging user experience.'
   },
   {
-    imgSrc: '/images/hemacover.png',
+    imgSrc: '/images/hema.png',
     title: 'HemaVision – Automated Blood Cell Analyzer',
     tags: ['AI & Full-Stack'],
     projectLink: 'https://github.com/Fachrilfr/Blood-Analyzer',
@@ -111,6 +111,14 @@ const projectsData: ProjectType[] = [
   },
   {
     imgSrc: '/images/sistemku.png',
+    screenshots: [
+      { src: '/images/sistemku/01-login.png', title: 'Login' },
+      { src: '/images/sistemku/02-dashboard-siswa.png', title: 'Dashboard Siswa' },
+      { src: '/images/sistemku/03-riwayat-absensi.png', title: 'Riwayat Absensi' },
+      { src: '/images/sistemku/04-nilai-saya.png', title: 'Nilai Saya' },
+      { src: '/images/sistemku/05-leaderboard-siswa.png', title: 'Leaderboard Siswa' },
+      { src: '/images/sistemku/06-dashboard-admin.png', title: 'Dashboard Admin' },
+    ],
     title: 'Sistemku – School Attendance & DSS',
     tags: ['Fullstack Web Application'],
     projectLink: 'https://github.com/smkspenerbangandirghantara-hub/absensi_siswa-main',

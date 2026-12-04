@@ -112,6 +112,7 @@ export const Projects = () => {
 
       {/* PROJECT DETAIL MODAL */}
       <ProjectDetailModal
+        key={selectedProject?.title}
         project={selectedProject}
         onClose={() => setSelectedProject(null)}
       />
