@@ -23,21 +23,21 @@ export const About = () => {
         >
             <SectionHeader 
                 subtitle='about'
-                title='Building impactful solutions through code and intelligence'
+                title='I build web apps that put AI to work.'
             />
 
             <motion.p
                 variants={fadeUp}
                 className='mt-4 text-zinc-600 dark:text-neutral-300'
             >
-                I am Muhammad Fachril Firmansyah, a 6th-semester Computer Science student at Binus University with a GPA of 3.85. I have a strong interest in software development and Artificial Intelligence, particularly in Computer Vision and Machine Learning, with experience working on several web-based projects throughout my studies.
+                I am Muhammad Fachril Firmansyah, a final-year Computer Science student at Binus University with a GPA of 3.86. I have a strong interest in software development and Artificial Intelligence, particularly in Computer Vision and Machine Learning, with experience working on several web-based projects throughout my studies.
             </motion.p>
 
             <motion.p
                 variants={fadeUp}
                 className='mt-2 text-zinc-600 dark:text-neutral-300'
             >
-                My stack includes JavaScript, React, and Node.js for modern application development, along with a foundational understanding of Machine Learning and Computer Vision. Through these projects, I have experience building functional and responsive applications while starting to explore AI implementations for solving simple problems.
+                My stack includes JavaScript, TypeScript, React, Next.js, and Node.js for web development, along with Python, Flask, TensorFlow, and OpenCV for Machine Learning and Computer Vision. Through these projects, I have gained experience building responsive applications and applying AI to practical problems.
             </motion.p>
 
             <motion.p

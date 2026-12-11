@@ -214,28 +214,34 @@ const education: ExperienceType[] = [
     year: '2023 – 2027',
     title: 'Student – Computer Science (Artificial Intelligence)',
     institute: 'Binus University',
-    desc: 'Computer Science student specializing in Artificial Intelligence with a GPA of 3.85, focusing on software development, Machine Learning, and Computer Vision.',
+    desc: 'Computer Science student specializing in Artificial Intelligence with a GPA of 3.86, focusing on software development, Machine Learning, and Computer Vision.',
   },
 ];
 
 const experience: ExperienceType[] = [
   {
-    year: '2025 – 2026',
-    title: 'Mathematics Teacher',
-    institute: 'SMK Penerbangan Dirghantara',
-    desc: 'Worked as a mathematics teacher while developing and managing the school profile website for SMKPD. Built responsive web pages, managed content updates, and optimized performance to deliver information effectively.',
+    year: 'September 2026 - December 2026',
+    title: 'Software Engineer Intern',
+    institute: 'PT Indofood CBP Sukses Makmur Tbk - Packaging Division | Tangerang',
+    desc: 'Built a reclaimer tracking application that calculated residue, solvent recovery, and solvent balance for each ink batch. Tracked hazardous waste from registration to vendor pickup and built two dashboards with Excel and PDF exports for production and HSE teams.',
   },
   {
-    year: '2025 – 2026',
-    title: 'Informatics Teacher',
-    institute: 'SMA Pramita',
-    desc: 'Worked as an Informatics teacher at SMA Pramita, focusing on teaching programming fundamentals and guiding students in coding, problem-solving, and developing basic software projects.',
+    year: 'January 2025 - July 2026',
+    title: 'Web Developer & Mathematics Teacher',
+    institute: 'SMK Penerbangan Dirghantara | Tangerang',
+    desc: 'Developed, deployed, and maintained the school website. Improved its responsive layout and performance, and taught students to solve problems through mathematics.',
   },
   {
-    year: '2024 – 2025',
+    year: 'July 2025 - July 2026',
+    title: 'Informatics & Artificial Intelligence Teacher',
+    institute: 'SMA Pramita | Tangerang',
+    desc: 'Taught programming, algorithms, and machine learning. Guided students through cleaning data, building models, and debugging code in hands-on projects.',
+  },
+  {
+    year: 'June 2024 - 2025',
     title: 'Web Developer',
-    institute: 'Pemoeda.idn',
-    desc: 'Designed and developed responsive web applications with a focus on performance, scalability, and user-friendly design. Optimized speed, usability, and SEO while delivering reliable and maintainable solutions.',
+    institute: 'Pemoeda.ofc | Jakarta',
+    desc: 'Developed responsive web interfaces, improved page load speed and cross-device compatibility, and maintained modular frontend code.',
   },
 ];
 

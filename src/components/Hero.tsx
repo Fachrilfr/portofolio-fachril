@@ -117,7 +117,7 @@ export const Hero = () => {
 
         <Button variant='outline' asChild>
           <a
-            href='/Fachril%20Firmansyah%20CV.pdf'
+            href='/CV_Fachril_Firmansyah_2026.pdf'
             target='_blank'
             rel='noopener noreferrer'
           >

@@ -58,11 +58,8 @@ export const Resume = () => {
                     <h2 className='text-3xl font-semibold mb-8'>Work Experience</h2>
 
                     <div className='space-y-8 border-l border-neutral pl-6'>
-                        {experience.map((item, i) => (
-                            <ExpCard
-                                key={i}
-                                item={item}
-                            />
+                        {experience.map((item) => (
+                            <ExpCard key={item.institute} item={item} />
                         ))}
                     </div>
                 </motion.div>
